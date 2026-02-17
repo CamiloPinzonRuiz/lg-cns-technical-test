@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+/**
+ * Custom dark mode variant configuration.
+ * Aligns with the document level class toggling strategy.
+ */
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/**
+ * Base body background colors.
+ * Ensures no white flashing during theme transitions.
+ */
+body {
+  margin: 0;
+  background-color: #f1f5f9; /* Slate-100 */
+  transition: background-color 0.3s ease;
+}
+
+/* Dark mode background override */
+.dark body {
+  background-color: #0f172a; /* Slate-900 */
+}
+
+/**
+ * Accessibility: Focus ring customization 
+ * Matches LG CNS brand color palette.
+ */
+:focus-visible {
+  outline: 2px solid #A50034;
+  outline-offset: 2px;
+}
