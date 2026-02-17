@@ -27,4 +27,33 @@ To run this project locally, follow these steps:
 
 1. **Clone the repository**:
    ```bash
-   git clone <your-repository-url>
+   git clone https://github.com/CamiloPinzonRuiz/lg-cns-technical-test.git
+2. **Install dependencies**:
+   ```bash
+   npm install
+3. **Run in development mode**:
+   ```bash
+   npm run dev
+   ```
+   Once the server starts, open your browser at: http://localhost:5173
+4. **Execute the test suite**:
+   ```bash
+   npm run test
+5. **Build for production**:
+   ```bash
+   npm run build
+## ⚙️ Configuration Files Included
+
+* **`tailwind.config.js`**: Configured with `darkMode: 'class'` to support manual theme switching and optimized for production purging.
+* **`vitest.config.js`**: Set up with `jsdom` environment and global testing support for Vue components.
+* **`.gitignore`**: Properly configured to exclude `node_modules`, `dist`, and environment files.
+* **`index.html`**: Custom branding including LG-specific favicon and metadata.
+
+## 📝 Code Standards
+
+* **English Codebase**: Logic, comments, and documentation in English to follow international standards.
+* **Spanish Interface**: Localized UI to meet specific user requirements.
+* **Solution Architecture**: Modular component structure and centralized state management for high maintainability.
+
+---
+Developed by **Camilo Pinzón** - Systems Engineer & Solutions Architect.
